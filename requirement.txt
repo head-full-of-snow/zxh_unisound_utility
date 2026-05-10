@@ -1,0 +1,7 @@
+beautifulsoup4 >=4.13.4
+requests
+os
+io
+loguru
+re
+python-docx >1.2.0
